@@ -62,7 +62,7 @@ I am a GNU+Linux user with strong interest in Identity and Access Management. I 
 
 | PR | Opened on | Status | Description |
 | --- | --- | --- | --- |
-| [6618](https://github.com/SigmaHQ/sigma/pull/6118) | Jul 8, 2026 | Merged | Contributed a Sigma rule to detect if "Block Public Access" settings of AWS S3 buckets were weakened (buckets made public) |
+| [6118](https://github.com/SigmaHQ/sigma/pull/6118) | Jul 8, 2026 | Merged | Contributed a Sigma rule to detect if "Block Public Access" settings of AWS S3 buckets were weakened (buckets made public) |
 
 ### [logpy/logpy](https://github.com/logpy/logpy)
 
